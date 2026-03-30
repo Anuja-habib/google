@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; display: flex; flex-direction: column; min-height: 100vh; }
+
+    /* Header */
+    header { display: flex; justify-content: flex-end; align-items: center; padding: 10px 20px; gap: 16px; }
+    header a { text-decoration: none; color: #202124; font-size: 13px; }
+    header a:hover { text-decoration: underline; }
+    .header-apps { width: 24px; height: 24px; cursor: pointer; }
+    .signin-btn {
+      background: #1a73e8; color: #fff; border: none; border-radius: 4px;
+      padding: 9px 23px; font-size: 14px; font-weight: 500; cursor: pointer;
+    }
+    .signin-btn:hover { background: #1558b0; }
+
+    /* Main */
+    main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 80px; }
+    .logo { font-size: 92px; font-weight: bold; margin-bottom: 28px; }
+    .logo .g1 { color: #4285F4; }
+    .logo .o1 { color: #EA4335; }
+    .logo .o2 { color: #FBBC05; }
+    .logo .g2 { color: #4285F4; }
+    .logo .l  { color: #34A853; }
+    .logo .e  { color: #EA4335; }
+
+    .search-container { width: 100%; max-width: 584px; margin-bottom: 24px; }
+    .search-bar {
+      display: flex; align-items: center; border: 1px solid #dfe1e5; border-radius: 24px;
+      padding: 10px 16px; transition: box-shadow 0.2s;
+    }
+    .search-bar:hover, .search-bar:focus-within {
+      box-shadow: 0 1px 6px rgba(32,33,36,.28); border-color: rgba(223,225,229,0);
+    }
+    .search-icon { width: 20px; height: 20px; margin-right: 12px; opacity: 0.5; }
+    .search-bar input {
+      flex: 1; border: none; outline: none; font-size: 16px; background: transparent;
+    }
+    .mic-icon { width: 24px; height: 24px; margin-left: 12px; cursor: pointer; }
+
+    .buttons { display: flex; gap: 12px; margin-top: 8px; }
+    .buttons button {
+      background: #f8f9fa; border: 1px solid #f8f9fa; border-radius: 4px;
+      padding: 10px 16px; font-size: 14px; color: #3c4043; cursor: pointer;
+    }
+    .buttons button:hover { border-color: #dadce0; box-shadow: 0 1px 1px rgba(0,0,0,.1); }
+
+    .language { margin-top: 20px; font-size: 13px; color: #70757a; }
+    .language a { color: #1a0dab; text-decoration: none; margin: 0 4px; }
+    .language a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer { background: #f2f2f2; border-top: 1px solid #dadce0; }
+    .footer-top { padding: 12px 20px; font-size: 14px; color: #70757a; }
+    .footer-bottom { display: flex; justify-content: space-between; padding: 12px 20px; border-top: 1px solid #dadce0; font-size: 13px; }
+    .footer-left, .footer-right { display: flex; gap: 20px; }
+    .footer-bottom a { text-decoration: none; color: #70757a; }
+    .footer-bottom a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="#">Gmail</a>
+    <a href="#">Images</a>
+    <!-- Grid icon (apps) -->
+    <svg class="header-apps" viewBox="0 0 24 24"><path fill="#5f6368" d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></svg>
+    <button class="signin-btn">Sign in</button>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <div class="logo">
+      <span class="g1">G</span><span class="o1">o</span><span class="o2">o</span><span class="g2">g</span><span class="l">l</span><span class="e">e</span>
+    </div>
+
+    <div class="search-container">
+      <div class="search-bar">
+        <svg class="search-icon" viewBox="0 0 24 24"><path fill="#9aa0a6" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input type="text" aria-label="Search" autofocus>
+        <svg class="mic-icon" viewBox="0 0 24 24"><path fill="#4285f4" d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3z"/><path fill="#34a853" d="M11 18.93A7.01 7.01 0 015 12h2c0 2.76 2.24 5 5 5s5-2.24 5-5h2a7.01 7.01 0 01-6 6.93V21h-2v-2.07z"/></svg>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button>Google Search</button>
+      <button>I'm Feeling Lucky</button>
+    </div>
+
+    <div class="language">
+      Google offered in:
+      <a href="#">हिन्दी</a>
+      <a href="#">বাংলা</a>
+      <a href="#">తెలుగు</a>
+      <a href="#">मराठी</a>
+      <a href="#">தமிழ்</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">India</div>
+    <div class="footer-bottom">
+      <div class="footer-left">
+        <a href="#">Advertising</a>
+        <a href="#">Business</a>
+        <a href="#">How Search works</a>
+      </div>
+      <div class="footer-right">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Settings</a>
+      </div>
+    </div>
+  </footer>
+<script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
+
+			embeddedservice_bootstrap.init(
+				'00Dak00000b9naT',
+				'Anypoint_Portal_Chat',
+				'https://slackdeploymentcom4-dev-ed.develop.my.site.com/ESWAnypointPortalChat1774866099858',
+				{
+					scrt2URL: 'https://slackdeploymentcom4-dev-ed.develop.my.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://slackdeploymentcom4-dev-ed.develop.my.site.com/ESWAnypointPortalChat1774866099858/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
+</body>
+</html>
